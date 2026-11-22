@@ -77,7 +77,7 @@
 
 ## ☾ Skills & Expertise
 
-In this section, I will be showing you my skills and expertise, based on my strengths, weaknesses, knowledge, hands-on learning, and experience.
+Hello World. These are the set of skills and expertise that I have in technology, along with my passion, curiosity, and creativity. I want to make an impact to the world of technology and contribute to a bigger future that comes in our near future.
 
 ### Interests & Ideas
 
