@@ -75,7 +75,7 @@
 
 <!-- ✦ SKILLS & EXPERTISE ✦ -->
 
-# ☾ Skills & Expertise
+## ☾ Skills & Expertise
 
 In this section, I will be showing you my skills and expertise, based on my strengths, weaknesses, knowledge, hands-on learning, and experience.
 
@@ -114,7 +114,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 
 <!-- ✦ TECH STACK ✦ -->
 
-## Tech Stack
+## ☾ Tech Stack
 
 <p align="center">
   ────────────୨ৎ────────────
@@ -135,7 +135,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 
 <!-- ✦ GITHUB STATS ✦ -->
 
-## GitHub Statistics
+## ☾ GitHub Statistics
 
 <p align="center">
   ────────────୨ৎ────────────
@@ -151,7 +151,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 
-## Repositories
+## ☾ Repositories
 
 <p align="center">
   ────────────୨ৎ────────────
