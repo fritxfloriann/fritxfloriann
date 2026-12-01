@@ -16,7 +16,7 @@
        alt="">
 
 <p align="center">
-  <img src="assets/Ichika_Hoshino.png"
+  <img src="assets/Ichika.png"
        alt="Mafuyu Asahina"
        width="100%">
 </p>
