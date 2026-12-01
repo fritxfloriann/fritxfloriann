@@ -70,7 +70,7 @@
  
 - Currently working on: `MARIN-STAR` and `Python-Projects`.
 
-<sub>「 I wonder what I really want to do... 」</sub>
+<sub>「 Music is my way of connecting people together... 」</sub>
 
 <!-- ✦ SKILLS & EXPERTISE ✦ -->
 
