@@ -1,13 +1,13 @@
 <!--
-    MAFUYU ASAHINA × NIGHTCORD AT 25:00
+    ICHIKA HOSHINO × LEO/NEED
     GitHub Profile README
     Palette:
-    #8888CC — Mafuyu Wisteria
-    #10111B — Midnight
-    #191B2B — Deep Sekai
-    #B8B8E8 — Lavender Mist
-    #91A8D8 — Moonlight Blue
-    #E4E4F0 — Soft Snow
+    #4B7BEC — Ichika Blue
+    #101827 — Midnight Blue
+    #17243A — Deep Blue
+    #A8C7F0 — Sky Blue
+    #DCEBFF — Soft Blue
+    #F0F4FA — Cloud White
 -->
 
 <!-- ✦ HEADER ✦ -->
