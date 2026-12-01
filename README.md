@@ -12,9 +12,8 @@
 
 <!-- ✦ HEADER ✦ -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10111B,50:191B2B,100:8888CC&height=3&section=footer"
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:17243A,100:4B7BEC&height=3&section=footer"
        alt="">
-</p>
 
 <p align="center">
   <img src="assets/Mafuyu_New.png"
@@ -235,7 +234,8 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
   <br><br>
   <sub>Thanks for visiting my GitHub profile. ❄️</sub>
   <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:10111B,50:191B2B,100:8888CC&height=3&section=footer"
+    
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:17243A,100:4B7BEC&height=3&section=footer"
        alt="">
 </p>
 
