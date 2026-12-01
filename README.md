@@ -230,11 +230,10 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 <p align="center">
   ୨୧ ───────────────────── ୨୧
   <br><br>
-  <i>「 25:00 — a world of our own. 」</i>
+  <i>「 Leo/need — beneath the same starry sky. 」</i>
   <br><br>
-  <sub>Thanks for visiting my GitHub profile. ❄️</sub>
+  <sub>Thanks for visiting my GitHub profile. 🎸</sub>
   <br><br>
-    
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:17243A,100:4B7BEC&height=3&section=footer"
        alt="">
 </p>
