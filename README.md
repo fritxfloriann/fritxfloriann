@@ -22,15 +22,15 @@
 </p>
 
 <p align="center">
-  <sub>☾ ２５時、ナイトコードで。 ✦ 25:00 ✦</sub>
+  <sub> ♪ Leo/need ✦ MORE MORE JUMP! ✦ </sub>
 </p>
 
 <h1 align="center">
-  "I wonder what I really want to do..."
+  "The stars are always shining..."
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=20&pause=1800&color=8888CC&center=true&vCenter=true&width=500&lines=Fritz+Anderson;Welcome+to+my+little+hobby;Appears+only+after+midnight;Nightcord+25%3A00+%E2%9C%A6"
+  <img src="https://readme-typing-svg.demolab.com/?font=Georgia&size=20&pause=1800&color=4B7BEC&center=true&vCenter=true&width=500&lines=Ichika+Hoshino;Making+code+is+my+passion;Leo%2Fneed+%E2%9C%A6"
        alt="Animated welcome message">
 </p>
 
