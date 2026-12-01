@@ -126,7 +126,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 <p align="center">
-  <sub>I'm still currently on Python. I will learn C++, JavaScript, HTML, and CSS in the future. Any of the languages not being used will be learned very soon.</sub>
+  <sub>I'm still currently using Python. I will learn C++, JavaScript, HTML, and CSS in the future. Any of the languages not being used will be learned very soon.</sub>
 </p>
 
 <p align="center">
