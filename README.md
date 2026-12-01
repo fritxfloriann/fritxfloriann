@@ -89,15 +89,15 @@ My work focuses on understanding how hardware and software interact, debugging e
 
 I have a couple of technical areas of expertise, ranging from hardware to software.
 
-• *Computer Hardware*
+### Computer Hardware
 
 I learned how computers work and used hardware to start learning about technology. Hardware in computing is how I got introduced to the world of technology. My skills are balanced across many aspects. This includes PC building, repairs, diagnosing issues, troubleshooting, and hardware maintenance.
 
-• *Computer Systems*
+### Computer Systems
 
 After developing my knowledge for the hardware of a computer, my next step was computer systems. I have experience configuring system files, working with operating systems, learning networking fundamentals, and resolving software conflicts.
 
-• *Programming*
+### Programming
 
 My journey to programming started with Hello World. I first learned Python through YouTube tutorials and then online. After a month of learning Python, I developed a couple of Python projects while still learning the fundamentals and writing maintainable code, and I plan to learn other programming languages in the future.
 
