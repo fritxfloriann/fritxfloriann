@@ -55,7 +55,7 @@
 
 ୨ৎ currently coding in python. ୨ৎ
 
-୨ৎ My beloved, Mafuyu Asahina. ୨ৎ
+୨ৎ My beloved, Ichika Hoshino. ୨ৎ
 ```
 
 ୨ৎ Hello World! Here is a short list for my introduction.
@@ -125,7 +125,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 <p align="center">
-  <sub>I'm still currently using Python. I will learn C++, JavaScript, HTML, and CSS in the future. Any of the languages not being used will be learned very soon.</sub>
+  <sub>I'm still using Python. I will learn C++, JavaScript, HTML, and CSS in the future. Any of the languages not being used will be learned very soon.</sub>
 </p>
 
 <p align="center">
