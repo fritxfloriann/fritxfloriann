@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <sub> ♪ Leo/need ✦ MORE MORE JUMP! ✦ </sub>
+  <sub> ♪ Leo/need ✦ </sub>
 </p>
 
 <h1 align="center">
