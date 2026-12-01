@@ -42,7 +42,7 @@
 
 <!-- ✦ ABOUT ME ✦ -->
 
-## ☾  About Me
+## ୨ৎ  About Me
 
 ```text
 ⋆｡°✩ user: fritxfloriann ⋆｡°✩
@@ -74,7 +74,7 @@
 
 <!-- ✦ SKILLS & EXPERTISE ✦ -->
 
-## ☾ Skills & Expertise
+## ୨ৎ Skills & Expertise
 
 Hello World. These are the set of skills and expertise that I have in technology, along with my passion, curiosity, and creativity. I want to make an impact to the world of technology and contribute to a bigger future that comes in our near future.
 
@@ -113,7 +113,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 
 <!-- ✦ TECH STACK ✦ -->
 
-## ☾ Tech Stack
+## ୨ৎ Tech Stack
 
 <p align="center">
   ────────────୨ৎ────────────
@@ -134,7 +134,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 
 <!-- ✦ GITHUB STATS ✦ -->
 
-## ☾ GitHub Statistics
+## ୨ৎ GitHub Statistics
 
 <p align="center">
   ────────────୨ৎ────────────
@@ -150,7 +150,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 
-## ☾ Repositories
+## ୨ৎ Repositories
 
 <p align="center">
   ────────────୨ৎ────────────
@@ -204,7 +204,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 
 <!-- ✦ CONNECT ✦ -->
 
-## ☾ ୨ৎ find me elsewhere ୨ৎ
+## ୨ৎ find me elsewhere ୨ৎ
 
 <p align="center">
   <a href="https://github.com/fritxfloriann">
