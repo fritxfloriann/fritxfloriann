@@ -35,9 +35,9 @@
 </p>
 
 <p align="center">
-  <i>「 眠れない夜に、音楽を。 」</i>
+  <i>「星のように、輝き続ける。」</i>
   <br>
-  <sub>Nightcord at 25:00. ♡</sub>
+  <sub> Leo/need. ♡ </sub>
 </p>
 
 <!-- ✦ ABOUT ME ✦ -->
