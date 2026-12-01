@@ -141,8 +141,8 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fritxfloriann&hide_border=true&background=10111B&ring=8888CC&fire=B8B8E8&currStreakLabel=8888CC&sideLabels=91A8D8&currStreakNum=E4E4F0&sideNums=E4E4F0&dates=9293A8"
-       alt="GitHub contribution streak">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fritxfloriann&hide_border=true&background=101827&ring=4B7BEC&fire=A8C7F0&currStreakLabel=4B7BEC&sideLabels=A8C7F0&currStreakNum=F0F4FA&sideNums=F0F4FA&dates=929FB5"
+     alt="GitHub contribution streak">
 </p>
 
 <p align="center">
@@ -208,15 +208,15 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 
 <p align="center">
   <a href="https://github.com/fritxfloriann">
-    <img src="https://img.shields.io/badge/GitHub-191B2B?style=flat-square&logo=github&logoColor=B8B8E8" />
+    <img src="https://img.shields.io/badge/GitHub-17243A?style=flat-square&logo=github&logoColor=A8C7F0" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://linktr.ee/unstxbleflxr1a">
-    <img
-      src="https://img.shields.io/badge/Linktree-8888CC?style=for-the-badge&logo=linktree&logoColor=E4E4F0"
-      alt="Linktree"
+   <img
+  src="https://img.shields.io/badge/Linktree-4B7BEC?style=for-the-badge&logo=linktree&logoColor=F0F4FA"
+  alt="Linktree"
     />
   </a>
 </p>
