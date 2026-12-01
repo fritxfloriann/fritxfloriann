@@ -95,11 +95,11 @@ I learned how computers work and used hardware to start learning about technolog
 
 • *Computer Systems*
 
-After developing my knowledge for the hardware of a computer, my next step was computer systems. I have experience configuring system files, tinkering with operating systems, learning fundamentals of networking, and fixing software conflicts.
+After developing my knowledge for the hardware of a computer, my next step was computer systems. I have experience configuring system files, working with operating systems, learning networking fundamentals, and resolving software conflicts.
 
 • *Programming*
 
-My journey to programming started with Hello World. I first learned Python through YouTube tutorials and then online. After a month of learning Python, I developed a couple of Python projects, still learning the fundamentals, writing maintainable code, and I plan to learn other programming languages in the future.
+My journey to programming started with Hello World. I first learned Python through YouTube tutorials and then online. After a month of learning Python, I developed a couple of Python projects while still learning the fundamentals and writing maintainable code, and I plan to learn other programming languages in the future.
 
 ### Documentation & Development
 
