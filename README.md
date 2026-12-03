@@ -116,20 +116,12 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 ## ୨ৎ Tech Stack
 
 <p align="center">
-  ────────────୨ৎ────────────
-</p>
-
-<p align="center">
   <img src="https://skillicons.dev/icons?i=python,css,git,github,vscode&theme=dark"
        alt="Fritz's development tools and software used.">
 </p>
 
 <p align="center">
   <sub>I'm still using Python. I will learn C++, JavaScript, HTML, and CSS in the future. Any of the languages not being used will be learned very soon.</sub>
-</p>
-
-<p align="center">
-  ────────────୨ৎ────────────
 </p>
 
 <!-- ✦ GITHUB STATS ✦ -->
