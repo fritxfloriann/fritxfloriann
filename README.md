@@ -116,12 +116,20 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 ## ୨ৎ Tech Stack
 
 <p align="center">
+  ୨୧ ───────────────────── ୨୧
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,css,git,github,vscode&theme=dark"
        alt="Fritz's development tools and software used.">
 </p>
 
 <p align="center">
   <sub>I'm still using Python. I will learn C++, JavaScript, HTML, and CSS in the future. Any of the languages not being used will be learned very soon.</sub>
+</p>
+
+<p align="center">
+  ୨୧ ───────────────────── ୨୧
 </p>
 
 <!-- ✦ GITHUB STATS ✦ -->
@@ -136,6 +144,10 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 ## ୨ৎ Repositories
 
 <p align="center">
+  ୨୧ ───────────────────── ୨୧
+</p>
+
+<p align="center">
   <img src="assets/MARIN_STAR_Repository.png"
        alt="MARIN-STAR"
        width="50%">
@@ -146,6 +158,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
       "A psychological horror visual novel adaptation from MARIN★ (マリン・スター), made by Project: Blackthrone."
     <br>
 </p>
+
 
 <p align="center">
   <img src="assets/Python_Projects_Repository.png"
@@ -167,6 +180,10 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
   <a href="https://github.com/fritxfloriann/Basics-in-Python">Basics-In-Python</a>
   <br>
   "The first repository made by myself, which included my first journey in Python."
+</p>
+
+<p align="center">
+  ୨୧ ───────────────────── ୨୧
 </p>
 
 <!-- ✦ CONNECT ✦ -->
