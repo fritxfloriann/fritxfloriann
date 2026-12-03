@@ -76,6 +76,10 @@
 
 ## ୨ৎ Skills & Expertise
 
+<p align="center">
+  ୨୧ ───────────────────── ୨୧
+</p></p>
+
 Hello World. These are the set of skills and expertise that I have in technology, along with my passion, curiosity, and creativity. I want to make an impact to the world of technology and contribute to a bigger future that comes in our near future.
 
 ### Interests & Ideas
@@ -110,6 +114,10 @@ Technical documentation should not just explain and execute code; it should show
 ### Areas of Interest
 
 Computer Hardware, Cloud Computing, Programming, Software Development, Game Development, System Troubleshooting, whilst continuing to learn more about technology and sustaining my skills and expertise.
+
+<p align="center">
+  ୨୧ ───────────────────── ୨୧
+</p></p>
 
 <!-- ✦ TECH STACK ✦ -->
 
