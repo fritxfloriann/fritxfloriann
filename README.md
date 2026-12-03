@@ -129,24 +129,11 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 ## ୨ৎ GitHub Statistics
 
 <p align="center">
-  ────────────୨ৎ────────────
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=fritxfloriann&hide_border=true&background=101827&ring=4B7BEC&fire=A8C7F0&currStreakLabel=4B7BEC&sideLabels=A8C7F0&currStreakNum=F0F4FA&sideNums=F0F4FA&dates=929FB5"
      alt="GitHub contribution streak">
 </p>
 
-<p align="center">
-  ────────────୨ৎ────────────
-</p>
-
-
 ## ୨ৎ Repositories
-
-<p align="center">
-  ────────────୨ৎ────────────
-</p>
 
 <p align="center">
   <img src="assets/MARIN_STAR_Repository.png"
@@ -161,10 +148,6 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 <p align="center">
-  ────────────୨ৎ────────────
-</p>
-
-<p align="center">
   <img src="assets/Python_Projects_Repository.png"
        alt="Python-Projects"
        width="50%">
@@ -176,10 +159,6 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 <p align="center">
-  ────────────୨ৎ────────────
-</p>
-
-<p align="center">
   <img src="assets/Basics_In_Python_Repository.png"
        alt="Basics-In-Python"
        width="50%">
@@ -188,10 +167,6 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
   <a href="https://github.com/fritxfloriann/Basics-in-Python">Basics-In-Python</a>
   <br>
   "The first repository made by myself, which included my first journey in Python."
-</p>
-
-<p align="center">
-  ────────────୨ৎ────────────
 </p>
 
 <!-- ✦ CONNECT ✦ -->
@@ -231,4 +206,3 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 <!-- End of README -->
-
