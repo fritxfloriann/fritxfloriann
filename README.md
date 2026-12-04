@@ -194,6 +194,14 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
   ୨୧ ───────────────────── ୨୧
 </p>
 
+## ୨ৎ
+
+<p align="center">
+  <img src="assets/hoshino_card.png"
+       alt="Ichika Hoshino"
+       width="100%">
+</p>
+
 <!-- ✦ CONNECT ✦ -->
 
 ## ୨ৎ find me elsewhere ୨ৎ
