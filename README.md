@@ -191,6 +191,18 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 </p>
 
 <p align="center">
+  <img src="assets/Website_Development_Repository.png"
+       alt="Web-Development"
+       width="50%">
+
+<p align="center">
+  <a href="https://github.com/fritxfloriann/Web-Development">Web Development</a>
+  <br>
+      "This repository is for developing websites and learning website development."
+    <br>
+</p>
+
+<p align="center">
   ୨୧ ───────────────────── ୨୧
 </p>
 
