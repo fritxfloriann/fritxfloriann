@@ -129,7 +129,7 @@ Computer Hardware, Cloud Computing, Programming, Software Development, Game Deve
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,css,git,github,vscode&theme=dark"
-       alt="Fritz's development tools and software used.">
+       alt="My own development tools and software that I use.">
 </p>
 
 <p align="center">
